@@ -4,7 +4,7 @@ Mi portafolio personal como desarrollador backend en C# y .NET. Reúne mis proye
 
 **🔗 [andres3105.github.io](https://andres3105.github.io)**
 
-![Vista previa del portafolio](public/og.png) 
+![Vista previa del portafolio](public/og.png)
 
 ## Objetivo
 
